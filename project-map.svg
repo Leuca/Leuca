@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="232" viewBox="0 0 846 232" role="img" aria-labelledby="title description">
+  <title id="title">Build, port, and package</title>
+  <desc id="description">A circuit diagram connects @Leuca to the VPN console, Orion O6N, and CIE RPMs.</desc>
+  <style>
+    @media (max-width: 500px) {
+      #map { transform: translate(53.4px, 10.4px) scale(1.32); }
+    }
+  </style>
+  <defs>
+    <filter id="shadow" x="-10%" y="-25%" width="125%" height="160%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#b9b9b9" />
+    </filter>
+  </defs>
+  <g id="map" transform="translate(143 36)">
+    <g fill="none" stroke="#72868d" stroke-width="1.5">
+      <path d="M247 60V72.93Q247 80 239.93 80H95.07Q88 80 88 87.07V100" />
+      <path d="M280 60V100" />
+      <path d="M313 60V72.93Q313 80 320.07 80H464.93Q472 80 472 87.07V100" />
+    </g>
+    <g filter="url(#shadow)" stroke-width="1.5">
+      <rect x="204" y="12" width="152" height="48" fill="#202830" stroke="#738b99" />
+      <rect x="12" y="100" width="152" height="48" fill="#17342b" stroke="#6fac89" />
+      <rect x="204" y="100" width="152" height="48" fill="#1c3047" stroke="#739aca" />
+      <rect x="396" y="100" width="152" height="48" fill="#392d20" stroke="#b59463" />
+    </g>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="16" text-anchor="middle" dominant-baseline="central">
+      <text x="280" y="36" fill="#f0f6fc">@Leuca</text>
+      <text x="88" y="124" fill="#e4f8e8">VPN console</text>
+      <text x="280" y="124" fill="#e6f0ff">Orion O6N</text>
+      <text x="472" y="124" fill="#fff0cf">CIE RPMs</text>
+    </g>
+  </g>
+</svg>

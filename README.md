@@ -4,25 +4,7 @@ Sometimes there’s a soldering iron involved.
 
 Here’s a selection of my work on GitHub. Some of my Linux kernel work lives on [GitLab](https://gitlab.com/Leuca).
 
-```mermaid
-%%{init: {"fontFamily":"ui-monospace, Consolas, monospace","flowchart":{"htmlLabels":false,"curve":"stepBefore","nodeSpacing":18,"rankSpacing":42,"padding":11}}}%%
-flowchart TB
-    accTitle: Build, port, and package
-    accDescr: Luca builds a SoftEther VPN console, ports CentOS Stream to the Orion O6N, and packages CIE middleware for Fedora.
-    luca["@Leuca"] --- vpn["VPN console"]
-    luca --- orion["Orion O6N"]
-    luca --- cie["CIE RPMs"]
-
-    classDef entry fill:#202830,stroke:#738b99,color:#f0f6fc,stroke-width:1.5px
-    classDef build fill:#17342b,stroke:#6fac89,color:#e4f8e8,stroke-width:1.5px
-    classDef port fill:#1c3047,stroke:#739aca,color:#e6f0ff,stroke-width:1.5px
-    classDef package fill:#392d20,stroke:#b59463,color:#fff0cf,stroke-width:1.5px
-    class luca entry
-    class vpn build
-    class orion port
-    class cie package
-    linkStyle default fill:none,stroke:#72868d,stroke-width:1.5px
-```
+![Circuit diagram connecting @Leuca to the VPN console, Orion O6N, and CIE RPMs](project-map.svg)
 
 [**Build**](#build-a-vpn-console) · [**Port**](#port-centos-stream-to-orion) · [**Package**](#package-cie-for-fedora)
 
